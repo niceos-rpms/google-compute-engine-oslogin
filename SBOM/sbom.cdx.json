@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/GoogleCloudPlatform/guest-oslogin"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "google-compute-engine-oslogin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "google-compute-engine-oslogin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20260129.00-3"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c11449438d673e82593ef60f4979f7dcac82aa677f737cfa1983d6c15eaf8b80"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4ce3fbce1699e8dcda019a2bfebce450aaace55090a370a254a41803fa17159f"
+        }
+      ],
+      "purl": "pkg:rpm/google-compute-engine-oslogin@20260129.00-3",
+      "type": "library",
+      "version": "20260129.00-3"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "da824457ae9c741a5b6267ccbf0fb41645fc636c9ae3eb56024eab936b8ef6fe"
+        }
+      ],
+      "name": "20260129.00.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/GoogleCloudPlatform/guest-oslogin/archive/refs/tags/20260129.00.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "20260129.00.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/GoogleCloudPlatform/guest-oslogin"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "google-compute-engine-oslogin",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "google-compute-engine-oslogin"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20260129.00-3"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c11449438d673e82593ef60f4979f7dcac82aa677f737cfa1983d6c15eaf8b80"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4ce3fbce1699e8dcda019a2bfebce450aaace55090a370a254a41803fa17159f"
+        }
+      ],
+      "purl": "pkg:rpm/google-compute-engine-oslogin@20260129.00-3",
+      "type": "library",
+      "version": "20260129.00-3"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

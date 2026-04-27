@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "20260129.00.tar.gz",
+      "gost12": "295ddedda6bdd8d662ccb25b08150a48dd4971d2893a1cd84ab2f683d73fc672",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "20260129.00.tar.gz",
+      "remote_url": "https://github.com/GoogleCloudPlatform/guest-oslogin/archive/refs/tags/20260129.00.tar.gz",
+      "sha256": "da824457ae9c741a5b6267ccbf0fb41645fc636c9ae3eb56024eab936b8ef6fe",
+      "size": 58689,
+      "token": "https://github.com/GoogleCloudPlatform/guest-oslogin/archive/refs/tags/20260129.00.tar.gz",
+      "wanted": "20260129.00.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "google-compute-engine-oslogin",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "20260129.00-3",
+    "name": "google-compute-engine-oslogin",
+    "release": "3",
+    "version": "20260129.00"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "google-compute-engine-oslogin.spec",
+    "gost12": "f97b2e5cd7c7f30c3a644aa0d475bff324329288054705c07edfeb43b95590ad",
+    "preprocessed_sha256": "3db09f277bc8ed60cf0d98906337b1a9acb2e9ef8fb9ed755bdd37aef71ee7a8",
+    "sha256": "c11449438d673e82593ef60f4979f7dcac82aa677f737cfa1983d6c15eaf8b80"
+  }
+}

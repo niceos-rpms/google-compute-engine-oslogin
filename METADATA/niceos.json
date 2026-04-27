@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:googlecloudplatform:guest-oslogin:*:*:*:*:*:*:*:*",
+      "reason": "github GoogleCloudPlatform/guest-oslogin"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:google-compute-engine-oslogin:google-compute-engine-oslogin:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "authselect",
+      "gcc",
+      "gcc-c++",
+      "make",
+      "pam-devel",
+      "pkgconfig",
+      "pkgconfig(json-c)",
+      "pkgconfig(libcurl)",
+      "systemd-rpm-macros"
+    ],
+    "Requires": [
+      "authselect",
+      "google-compute-engine-oslogin(x86-64) = 20260129.00-3",
+      "openssh-server",
+      "pam",
+      "shadow-utils",
+      "sudo",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/google-compute-engine-oslogin@20260129.00-3"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4ce3fbce1699e8dcda019a2bfebce450aaace55090a370a254a41803fa17159f",
+  "metadata_format": 2,
+  "package_dir": "google-compute-engine-oslogin",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/google-compute-engine-oslogin.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "20260129.00.tar.gz",
+        "gost12": "295ddedda6bdd8d662ccb25b08150a48dd4971d2893a1cd84ab2f683d73fc672",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "20260129.00.tar.gz",
+        "remote_url": "https://github.com/GoogleCloudPlatform/guest-oslogin/archive/refs/tags/20260129.00.tar.gz",
+        "sha256": "da824457ae9c741a5b6267ccbf0fb41645fc636c9ae3eb56024eab936b8ef6fe",
+        "size": 58689,
+        "token": "https://github.com/GoogleCloudPlatform/guest-oslogin/archive/refs/tags/20260129.00.tar.gz",
+        "wanted": "20260129.00.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20260129.00-3",
+    "gost12": "f97b2e5cd7c7f30c3a644aa0d475bff324329288054705c07edfeb43b95590ad",
+    "license": "Apache-2.0",
+    "name_tag": "google-compute-engine-oslogin",
+    "preprocessed_sha256": "3db09f277bc8ed60cf0d98906337b1a9acb2e9ef8fb9ed755bdd37aef71ee7a8",
+    "release": "3",
+    "sha256": "c11449438d673e82593ef60f4979f7dcac82aa677f737cfa1983d6c15eaf8b80",
+    "summary": "OS Login NSS/PAM modules and helpers for cloud SSH access",
+    "url": "https://github.com/GoogleCloudPlatform/guest-oslogin",
+    "version": "20260129.00"
+  },
+  "upstream_hints": {
+    "github": [
+      "GoogleCloudPlatform/guest-oslogin"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
